@@ -1,0 +1,6 @@
+{
+  "name": "ProofDesk",
+  "description": "Step-by-step mathematics solver, guided tutor, interactive function grapher, and practice studio for students.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
